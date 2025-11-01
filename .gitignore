@@ -1,0 +1,8 @@
+# Pre-tokenized data files (large binary files)
+labelled_encodings.pt
+raw_encodings.pt
+
+# OS
+.DS_Store
+Thumbs.db
+
